@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 72" width="64" height="72" role="img" aria-label="Antixor Academy Crest">
+  <defs>
+    <linearGradient id="axShieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D4334"/>
+      <stop offset="100%" stop-color="#072B22"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Shield -->
+  <path d="M32 3L6 13.5V34.5C6 51.2 17.1 63.7 32 69C46.9 63.7 58 51.2 58 34.5V13.5L32 3Z" fill="url(#axShieldGrad)"/>
+  <!-- Inner Trim -->
+  <path d="M32 8.2L11 16.7V34.3C11 48.2 19.9 58.6 32 63.3C44.1 58.6 53 48.2 53 34.3V16.7L32 8.2Z" fill="none" stroke="#18B278" stroke-width="1.6" stroke-opacity="0.55"/>
+  <!-- Stylized Crest: Open Book / Academic V -->
+  <path d="M32 20L19 25.5V40.5C19 42.2 20 43.7 21.5 44.3L32 48.5L42.5 44.3C44 43.7 45 42.2 45 40.5V25.5L32 20ZM23 28.4L30 25.4V43.4L23 40.5V28.4ZM41 40.5L34 43.4V25.4L41 28.4V40.5Z" fill="#FFFFFF"/>
+  <!-- Emerald Spire / Growth Leaf -->
+  <path d="M32 14.5L35.2 20.4L32 22.2L28.8 20.4L32 14.5Z" fill="#2AD08E"/>
+  <!-- Crisp Diagonal Ribbon Accent -->
+  <path d="M18 49.5L32 55.2L46 49.5" fill="none" stroke="#2AD08E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

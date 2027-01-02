@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Programmes — Antixor Academy</title>
+  <meta name="description" content="Structured undergraduate and postgraduate degree programmes across computing, engineering, business, and life sciences.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <script>try{if(localStorage.getItem("antixor_edu_v1_theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(_){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Playfair+Display:ital,wght@0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body data-root="" data-page="academic">
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+  <header data-component="header"></header>
+
+  <main id="mainContent">
+    <section class="page-hero-band">
+      <img src="assets/img/hero-academic.jpg" alt="" class="page-hero-band__bg">
+      <div class="container">
+        <ul class="ax-breadcrumb">
+          <li><a href="index.html">Home</a></li>
+          <li class="ax-breadcrumb__sep"><i class="bi bi-chevron-right"></i></li>
+          <li aria-current="page">Academic Programmes</li>
+        </ul>
+        <span class="eyebrow eyebrow--inverse">Degree Pathways</span>
+        <h1 style="color:#fff;max-width:740px;">Structured Academic <span class="text-accent-italic text-mint">Programmes</span></h1>
+        <p class="section-lead section-lead--inverse mt-3 mb-0">Credit-based undergraduate and postgraduate curricula combining foundational theory, applied research labs, and industry mentorship.</p>
+      </div>
+    </section>
+
+    <section class="section-pad bg-surface-50">
+      <div class="container">
+        <div class="filter-toolbar mb-4">
+          <div class="filter-tabs" id="academicTabs" role="tablist">
+            <button type="button" class="filter-tab is-active" data-level="All">All Levels</button>
+            <button type="button" class="filter-tab" data-level="Undergraduate">Undergraduate</button>
+            <button type="button" class="filter-tab" data-level="Postgraduate">Postgraduate</button>
+          </div>
+          <div class="search-field" style="min-width:240px;">
+            <i class="bi bi-search search-field__icon" aria-hidden="true"></i>
+            <input type="search" id="academicSearch" class="form-control" placeholder="Search degree or department...">
+          </div>
+        </div>
+
+        <div class="row g-4" id="academicGrid"></div>
+      </div>
+    </section>
+
+    <!-- Academic Structure Highlights -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="eyebrow">Academic Framework</span>
+          <h2 class="section-title">How Our Semesters Prepare You</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3"><div class="step-card"><div class="step-card__num"><i class="bi bi-layers"></i></div><h3 class="h6">Core Foundations</h3><p class="small text-muted-ax mb-0">Rigorous discipline fundamentals taught with interactive seminar guides.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="step-card"><div class="step-card__num"><i class="bi bi-cpu"></i></div><h3 class="h6">Applied Lab Studios</h3><p class="small text-muted-ax mb-0">Weekly studio hours in computing, robotics, biology, and business analytics.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="step-card"><div class="step-card__num"><i class="bi bi-globe2"></i></div><h3 class="h6">Global Electives</h3><p class="small text-muted-ax mb-0">Cross-department electives and semester exchange options with partner schools.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="step-card"><div class="step-card__num"><i class="bi bi-briefcase"></i></div><h3 class="h6">Industry Capstone</h3><p class="small text-muted-ax mb-0">Final-term portfolio project reviewed directly by faculty and hiring leads.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Track Academic Spectrum -->
+    <section class="section-pad bg-surface-50 border-top border-ax">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="eyebrow">Comprehensive Spectrum</span>
+          <h2 class="section-title mb-2">Four Academic &amp; Career Pathways</h2>
+          <p class="section-lead mx-auto mb-0">From school foundations through postgraduate research and job-ready skill tracks, every pathway follows transparent schedules and eligibility criteria.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3"><div class="info-icon-row flex-column"><div class="info-icon-row__icon"><i class="bi bi-building"></i></div><div><h3 class="h6 mb-1">School &amp; College Programmes</h3><p class="small text-muted-ax mb-2">Degree tracks (B.Sc., B.Tech, BBA, M.Sc., MBA) and Class 9–12 academic reinforcement aligned with national boards.</p><a href="admissions.html" class="link-arrow small"><span>Check Eligibility</span><i class="bi bi-arrow-right"></i></a></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="info-icon-row flex-column"><div class="info-icon-row__icon"><i class="bi bi-bullseye"></i></div><div><h3 class="h6 mb-1">Competitive Exam Prep</h3><p class="small text-muted-ax mb-2">Focused coaching cohorts for engineering (JEE), medical (NEET), Olympiad, IELTS, and GRE entrance examinations.</p><a href="coaching-classes.html" class="link-arrow small"><span>View Batches</span><i class="bi bi-arrow-right"></i></a></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="info-icon-row flex-column"><div class="info-icon-row__icon"><i class="bi bi-patch-check"></i></div><div><h3 class="h6 mb-1">Professional Certifications</h3><p class="small text-muted-ax mb-2">Short-format PG diplomas and micro-credentials in Applied AI, Financial Analytics, and Cloud Web Engineering.</p><a href="courses.html?category=Diploma+%26+Certificate" class="link-arrow small"><span>Browse Certs</span><i class="bi bi-arrow-right"></i></a></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="info-icon-row flex-column"><div class="info-icon-row__icon"><i class="bi bi-rocket-takeoff"></i></div><div><h3 class="h6 mb-1">Skill &amp; Career Courses</h3><p class="small text-muted-ax mb-2">Portfolio studios, UI/UX design systems, communication mastery, and mock interview clinics built for employability.</p><a href="courses.html?category=Online+Learning" class="link-arrow small"><span>Explore Skills</span><i class="bi bi-arrow-right"></i></a></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section data-component="cta-banner"></section>
+  </main>
+
+  <footer data-component="footer"></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

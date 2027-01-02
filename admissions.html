@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admissions &amp; Enrolment — Antixor Academy</title>
+  <meta name="description" content="Apply online to Antixor Academy academic programmes or coaching classes and track your application status.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <script>try{if(localStorage.getItem("antixor_edu_v1_theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(_){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Playfair+Display:ital,wght@0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body data-root="" data-page="admissions">
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+  <header data-component="header"></header>
+
+  <main id="mainContent">
+    <section class="page-hero-band">
+      <img src="assets/img/hero-admissions.jpg" alt="" class="page-hero-band__bg">
+      <div class="container">
+        <ul class="ax-breadcrumb">
+          <li><a href="index.html">Home</a></li>
+          <li class="ax-breadcrumb__sep"><i class="bi bi-chevron-right"></i></li>
+          <li aria-current="page">Admissions / Enrolment</li>
+        </ul>
+        <span id="admHeroEyebrow" class="eyebrow eyebrow--inverse">Admissions Open</span>
+        <h1 style="color:#fff;max-width:740px;">Begin Your Application <span class="text-accent-italic text-mint">Today</span></h1>
+        <p class="section-lead section-lead--inverse mt-3 mb-0">Submit your admission request in under two minutes or look up an existing application status.</p>
+      </div>
+    </section>
+
+    <!-- 4-Step Admissions Process -->
+    <section class="section-pad-sm">
+      <div class="container">
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-3"><div class="step-card"><div class="step-card__num">01</div><h2 class="h6">Submit Application</h2><p class="small text-muted-ax mb-0">Choose your academic programme or coaching cohort online.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="step-card"><div class="step-card__num">02</div><h2 class="h6">Counselling Call</h2><p class="small text-muted-ax mb-0">Meet a mentor to align course goals and scholarship options.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="step-card"><div class="step-card__num">03</div><h2 class="h6">Offer &amp; Waiver</h2><p class="small text-muted-ax mb-0">Receive formal seat confirmation and merit fee waiver notice.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="step-card"><div class="step-card__num">04</div><h2 class="h6">Orientation Day</h2><p class="small text-muted-ax mb-0">Pick up your campus pass, study kit, and semester schedule.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Application Form + Status Lookup -->
+    <section class="section-pad-sm bg-surface-50 border-top border-ax">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="ax-panel">
+              <span class="eyebrow">Online Form (Demo)</span>
+              <h2 class="h4 mb-3">Admission &amp; Enrolment Application</h2>
+              <div class="alert alert-info small mb-3" role="note">
+                <i class="bi bi-info-circle me-2" aria-hidden="true"></i>
+                <strong>Sample only:</strong> Saved in this browser only. Submissions are not sent to admissions staff or a remote server.
+              </div>
+              <div id="admissionSuccessBox" class="alert alert-success d-none small" role="alert"></div>
+              <div id="admissionNoticeBox" class="alert alert-warning d-none small" role="alert"></div>
+              <form id="admissionForm" class="needs-validation" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label" for="admName">Full Name *</label>
+                    <input type="text" id="admName" class="form-control" placeholder="e.g. Meera Sundar" required>
+                    <div class="invalid-feedback">Please enter applicant name.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="admEmail">Email Address *</label>
+                    <input type="email" id="admEmail" class="form-control" placeholder="applicant@example.com" required>
+                    <div class="invalid-feedback">Enter a valid email address.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="admPhone">Student Phone *</label>
+                    <input type="tel" id="admPhone" class="form-control" placeholder="+91 98400 00000" required>
+                    <div class="invalid-feedback">Enter a contact number.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="admQualification">Current Qualification / Grade *</label>
+                    <input type="text" id="admQualification" class="form-control" placeholder="e.g. Class 12 / B.Sc. Final Year" required>
+                    <div class="invalid-feedback">Enter current qualification or grade.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="admParentName">Parent / Guardian Name *</label>
+                    <input type="text" id="admParentName" class="form-control" placeholder="e.g. Sundar Rajan" required>
+                    <div class="invalid-feedback">Enter parent or guardian name.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="admParentPhone">Parent / Guardian Phone *</label>
+                    <input type="tel" id="admParentPhone" class="form-control" placeholder="+91 98400 11111" required>
+                    <div class="invalid-feedback">Enter parent contact number.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="admIntake">Preferred Intake *</label>
+                    <select id="admIntake" class="form-select" required>
+                      <option value="">Select an open intake...</option>
+                    </select>
+                    <div class="invalid-feedback">Please choose an open intake cohort.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="admProgramme">Programme / Coaching Course *</label>
+                    <select id="admProgramme" class="form-select" required>
+                      <option value="">Select a programme or course...</option>
+                    </select>
+                    <div class="invalid-feedback">Please choose a programme or course.</div>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn-ax btn-emerald btn-ax-lg w-100">
+                      <span>Submit Application</span>
+                      <i class="bi bi-arrow-right btn-arrow"></i>
+                    </button>
+                    <p class="small text-muted-ax mt-2 mb-0 text-center">Sample only: saved locally in this browser for the demo Admin Dashboard (not sent to real staff).</p>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div class="col-lg-5 d-flex flex-column gap-4">
+            <div class="ax-panel">
+              <span class="eyebrow">Track Status</span>
+              <h2 class="h5 mb-2">Application Status Lookup</h2>
+              <p class="small text-muted-ax mb-3">Enter your Reference ID (e.g. <code>adm_1001</code>) or email address.</p>
+              <div class="input-group">
+                <input type="text" id="statusLookupInput" class="form-control" placeholder="adm_1001 or email">
+                <button type="button" class="btn-ax btn-emerald btn-ax-sm" id="statusLookupBtn">Check</button>
+              </div>
+              <div id="statusLookupResult"></div>
+            </div>
+
+            <div class="ax-panel bg-forest-900 text-white border-0">
+              <span class="eyebrow eyebrow--inverse">Merit Scholarships &amp; Support</span>
+              <h3 class="h5 text-white mb-2">Up to 50% Tuition Waiver</h3>
+              <p class="small text-white-50 mb-3">Awarded for strong board grades, national entrance percentiles, Olympiad honors, and creative portfolios.</p>
+              <div class="d-flex flex-wrap gap-2 align-items-center">
+                <a href="faqs.html" class="link-arrow text-mint"><span>Scholarship FAQs</span><i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Eligibility, Batches & Fee Structure Summary -->
+    <section class="section-pad border-top border-ax">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <span class="eyebrow">Eligibility &amp; Payment</span>
+            <h2 class="h4 mb-3">Requirements &amp; Accepted Modes</h2>
+            <div class="d-grid gap-3 small">
+              <div class="info-icon-row"><div class="info-icon-row__icon"><i class="bi bi-mortarboard"></i></div><div><strong class="d-block text-ink">Undergraduate &amp; Diploma</strong><span class="text-muted-ax">10+2 completion (55%–65% aggregate depending on track).</span></div></div>
+              <div class="info-icon-row"><div class="info-icon-row__icon"><i class="bi bi-award"></i></div><div><strong class="d-block text-ink">Postgraduate &amp; PG Diplomas</strong><span class="text-muted-ax">Relevant bachelor's degree (60%+) &amp; short advising interview.</span></div></div>
+              <div class="info-icon-row"><div class="info-icon-row__icon"><i class="bi bi-credit-card"></i></div><div><strong class="d-block text-ink">Payment &amp; Installments</strong><span class="text-muted-ax">Annual, semester, or 0%-interest quarterly installments via bank transfer, UPI, or card (no online payment charged in demo).</span></div></div>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <span class="eyebrow">Fee &amp; Batch Snapshot</span>
+            <h2 class="h4 mb-3">Available Intakes &amp; Tuition Guide</h2>
+            <div class="ax-table-wrap table-responsive">
+              <table class="table ax-table">
+                <thead>
+                  <tr><th>Track</th><th>Next Intake</th><th>Batch Mode</th><th>Tuition Range</th></tr>
+                </thead>
+                <tbody id="admIntakeTableBody">
+                  <tr><td colspan="4" class="text-muted-ax small">Loading open intake schedule...</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p id="admIntakeArchivedNote" class="small text-muted-ax mt-2 mb-0 d-none"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section data-component="cta-banner"></section>
+  </main>
+
+  <footer data-component="footer"></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog &amp; Learning Resources — Antixor Academy</title>
+  <meta name="description" content="Read campus updates, study strategy articles, exam guides, and career advice from Antixor Academy mentors.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <script>try{if(localStorage.getItem("antixor_edu_v1_theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(_){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Playfair+Display:ital,wght@0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body data-root="" data-page="blog">
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+  <header data-component="header"></header>
+
+  <main id="mainContent">
+    <section class="page-hero-band">
+      <img src="assets/img/hero-blog.jpg" alt="" class="page-hero-band__bg">
+      <div class="container">
+        <ul class="ax-breadcrumb">
+          <li><a href="index.html">Home</a></li>
+          <li class="ax-breadcrumb__sep"><i class="bi bi-chevron-right"></i></li>
+          <li aria-current="page">Blog / Learning Resources</li>
+        </ul>
+        <span class="eyebrow eyebrow--inverse">Insights &amp; Guides</span>
+        <h1 style="color:#fff;max-width:740px;">News, Study Tips &amp; Learning <span class="text-accent-italic text-mint">Resources</span></h1>
+        <p class="section-lead section-lead--inverse mt-3 mb-0">Articles written by faculty mentors and downloadable revision frameworks designed for focused learners.</p>
+      </div>
+    </section>
+
+    <section class="section-pad bg-surface-50">
+      <div class="container">
+        <div class="filter-toolbar mb-4">
+          <div class="filter-tabs" id="blogTabs">
+            <button type="button" class="filter-tab is-active" data-category="All">All</button>
+            <button type="button" class="filter-tab" data-category="Campus News">Campus News</button>
+            <button type="button" class="filter-tab" data-category="Study Tips">Study Tips</button>
+            <button type="button" class="filter-tab" data-category="Coaching">Coaching</button>
+            <button type="button" class="filter-tab" data-category="Careers">Careers</button>
+            <button type="button" class="filter-tab" data-category="Global">Global</button>
+            <button type="button" class="filter-tab" data-category="Design">Design</button>
+          </div>
+          <div class="search-field" style="min-width:220px;">
+            <i class="bi bi-search search-field__icon" aria-hidden="true"></i>
+            <input type="search" id="blogSearch" class="form-control" placeholder="Search articles...">
+          </div>
+        </div>
+
+        <div class="row g-4" id="blogGrid"></div>
+      </div>
+    </section>
+
+    <!-- Downloadable Study Guides (Demo Triggers) -->
+    <section class="section-pad-sm">
+      <div class="container">
+        <span class="eyebrow">Student Toolkits</span>
+        <h2 class="section-title mb-4">Quick Revision Guides</h2>
+        <div class="row g-3">
+          <div class="col-md-4"><div class="info-icon-row justify-content-between align-items-center"><div class="d-flex gap-3 align-items-center"><div class="info-icon-row__icon"><i class="bi bi-file-earmark-pdf"></i></div><div><strong class="d-block text-ink">6-Week Exam Planner</strong><small class="text-muted-ax">Checklist &amp; revision calendar</small></div></div><button type="button" class="btn-ax btn-outline-emerald btn-ax-sm" data-download-guide="6-Week Exam Planner">Get</button></div></div>
+          <div class="col-md-4"><div class="info-icon-row justify-content-between align-items-center"><div class="d-flex gap-3 align-items-center"><div class="info-icon-row__icon"><i class="bi bi-journal-text"></i></div><div><strong class="d-block text-ink">Interview Readiness Kit</strong><small class="text-muted-ax">Portfolio &amp; mock Q&amp;A prompts</small></div></div><button type="button" class="btn-ax btn-outline-emerald btn-ax-sm" data-download-guide="Interview Readiness Kit">Get</button></div></div>
+          <div class="col-md-4"><div class="info-icon-row justify-content-between align-items-center"><div class="d-flex gap-3 align-items-center"><div class="info-icon-row__icon"><i class="bi bi-bookmark-star"></i></div><div><strong class="d-block text-ink">Scholarship Handbook</strong><small class="text-muted-ax">Eligibility &amp; application tips</small></div></div><button type="button" class="btn-ax btn-outline-emerald btn-ax-sm" data-download-guide="Scholarship Handbook">Get</button></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section data-component="cta-banner"></section>
+  </main>
+
+  <footer data-component="footer"></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

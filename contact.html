@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Antixor Academy</title>
+  <meta name="description" content="Get in touch with Antixor Academy for admissions enquiries, coaching schedules, campus visits, and partnerships.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <script>try{if(localStorage.getItem("antixor_edu_v1_theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(_){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Playfair+Display:ital,wght@0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body data-root="" data-page="contact">
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+  <header data-component="header"></header>
+
+  <main id="mainContent">
+    <section class="page-hero-band">
+      <img src="assets/img/hero-contact.jpg" alt="" class="page-hero-band__bg">
+      <div class="container">
+        <ul class="ax-breadcrumb">
+          <li><a href="index.html">Home</a></li>
+          <li class="ax-breadcrumb__sep"><i class="bi bi-chevron-right"></i></li>
+          <li aria-current="page">Contact Us</li>
+        </ul>
+        <span class="eyebrow eyebrow--inverse">Get in Touch</span>
+        <h1 style="color:#fff;max-width:720px;">We're Here to Guide Your Next <span class="text-accent-italic text-mint">Step</span></h1>
+        <p class="section-lead section-lead--inverse mt-3 mb-0">Reach out to our admissions desk, coaching coordinators, or schedule an in-person campus tour.</p>
+      </div>
+    </section>
+
+    <section class="section-pad bg-surface-50">
+      <div class="container">
+        <div class="row g-3 mb-5">
+          <div class="col-md-3 col-sm-6"><a href="tel:+914428154490" class="info-icon-row text-decoration-none"><div class="info-icon-row__icon"><i class="bi bi-telephone"></i></div><div><strong class="d-block text-ink">Call Directly</strong><span class="small text-muted-ax">+91 44 2815 4490</span></div></a></div>
+          <div class="col-md-3 col-sm-6"><div class="info-icon-row"><div class="info-icon-row__icon"><i class="bi bi-whatsapp"></i></div><div><strong class="d-block text-ink">WhatsApp Desk</strong><span class="small text-muted-ax">Demo placeholder (disabled)</span></div></div></div>
+          <div class="col-md-3 col-sm-6"><div class="info-icon-row"><div class="info-icon-row__icon"><i class="bi bi-envelope"></i></div><div><strong class="d-block text-ink">Email Desk</strong><span class="small text-muted-ax">admissions@antixoracademy.edu (demo)</span></div></div></div>
+          <div class="col-md-3 col-sm-6"><div class="info-icon-row"><div class="info-icon-row__icon"><i class="bi bi-clock"></i></div><div><strong class="d-block text-ink">Office Hours</strong><span class="small text-muted-ax">Mon – Sat · 8:30 AM – 6:30 PM</span></div></div></div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="ax-panel">
+              <span class="eyebrow">Send a Message (Demo)</span>
+              <h2 class="h4 mb-3">General &amp; Admissions Enquiry</h2>
+              <div class="alert alert-info small mb-3" role="note">
+                <i class="bi bi-info-circle me-2" aria-hidden="true"></i>
+                <strong>Sample only:</strong> Saved in this browser only. Enquiries are not sent to staff or a remote server.
+              </div>
+              <div id="contactSuccessBox" class="alert alert-success d-none small" role="alert"></div>
+              <form id="contactForm" class="needs-validation" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label" for="cntName">Full Name *</label>
+                    <input type="text" id="cntName" class="form-control" placeholder="Your full name" required>
+                    <div class="invalid-feedback">Please enter your name.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="cntEmail">Email Address *</label>
+                    <input type="email" id="cntEmail" class="form-control" placeholder="name@example.com" required>
+                    <div class="invalid-feedback">Please enter a valid email.</div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="cntSubject">Subject *</label>
+                    <input type="text" id="cntSubject" class="form-control" placeholder="e.g. Scholarship inquiry or campus visit" required>
+                    <div class="invalid-feedback">Please enter a subject.</div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="cntMessage">Message *</label>
+                    <textarea id="cntMessage" class="form-control" rows="4" placeholder="How can our team help you?" required></textarea>
+                    <div class="invalid-feedback">Please share your message.</div>
+                  </div>
+                  <div class="col-12 d-flex flex-wrap gap-2">
+                    <button type="submit" class="btn-ax btn-emerald btn-ax-lg"><span>Save Sample Enquiry</span><i class="bi bi-arrow-right btn-arrow"></i></button>
+                  </div>
+                  <div class="col-12">
+                    <p class="small text-muted-ax mt-0 mb-0">Sample only: saved locally in this browser for the demo Admin Dashboard (not sent to real staff).</p>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="campus-map-card h-100">
+              <iframe
+                class="campus-map-card__frame"
+                title="Antixor Academy Location Map — Adyar, Chennai"
+                src="https://maps.google.com/maps?q=Adyar,%20Chennai,%20India&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen></iframe>
+              <div class="campus-map-card__panel">
+                <span class="campus-map-pin"><i class="bi bi-geo-alt-fill text-mint"></i>Antixor Academy Main Campus</span>
+                <h2 class="h4 text-white mt-3 mb-1">42 Greenway Boulevard</h2>
+                <p class="text-white-50 small mb-3">Adyar, Chennai — India · 5 minutes from Adyar Cultural Hub &amp; Metro Connector.</p>
+                <div class="d-flex flex-wrap gap-2">
+                  <button type="button" class="btn-ax btn-mint btn-ax-sm" id="copyAddressBtn"><i class="bi bi-clipboard"></i><span>Copy Address</span></button>
+                  <a href="https://maps.google.com/?q=Adyar,+Chennai,+India" target="_blank" rel="noopener noreferrer" class="btn-ax btn-outline-frosted btn-ax-sm"><i class="bi bi-map"></i><span>Get Directions</span></a>
+                  <a href="campus.html" class="btn-ax btn-outline-frosted btn-ax-sm">Campus Gallery</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section data-component="cta-banner"></section>
+  </main>
+
+  <footer data-component="footer"></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

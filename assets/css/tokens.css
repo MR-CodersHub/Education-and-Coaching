@@ -1,0 +1,214 @@
+/* ============================================================================
+   ANTIXOR ACADEMY — DESIGN TOKENS
+   Phase 1: Project Setup & Design System
+   Palette extracted directly from approved-ui-reference (Forest Green & White)
+   ============================================================================ */
+
+:root {
+  /* ---- Core Forest Green Palette ---- */
+  --ax-forest-950: #051f19;   /* Deepest pine: bottom copyright strip, hero shadow anchor */
+  --ax-forest-900: #06241c;   /* Primary dark footer surface */
+  --ax-forest-850: #072b22;   /* Dark CTA banner & hero left wash */
+  --ax-forest-800: #093328;   /* Split About panel ("A Place to Learn, Grow and Belong") */
+  --ax-forest-750: #0b3b2e;   /* Secondary dark card/panel & hover anchor */
+  --ax-forest-700: #104f3e;   /* Elevated dark forest accent surface */
+
+  /* ---- Brand Emerald & Mint Accents ---- */
+  --ax-emerald-700: #0c5841;  /* Pressed/deep button hover */
+  --ax-emerald-600: #0f6a4f;  /* Primary button, active filter tab, event date badge */
+  --ax-emerald-500: #127a5a;  /* Hover emerald, icon chips, eyebrow links */
+  --ax-mint-600:    #138c5f;  /* Hover on bright mint CTA buttons */
+  --ax-mint-500:    #16a36d;  /* High-contrast CTA on dark forest ("Explore Programs", "Apply Now") */
+  --ax-mint-400:    #22bd81;  /* Subtle highlights & active rings on dark surfaces */
+  --ax-mint-300:    #56dba6;  /* Hero italic serif accent ("Here") & dark-bg eyebrows */
+  --ax-mint-100:    #dff2ea;  /* Soft pill/icon chip tint */
+  --ax-mint-50:     #eef7f3;  /* Subtle hover tint & active row fill */
+
+  /* ---- Neutrals & Light Surfaces ---- */
+  --ax-white:       #ffffff;  /* Pure white for dark surfaces, buttons & hero ink */
+  --ax-bg-page:     #ffffff;
+  --ax-bg-card:     #ffffff;
+  --ax-bg-elevated: #ffffff;
+  --ax-surface-50:  #f9fbfa;  /* Ultra-light alternate section canvas */
+  --ax-surface-100: #f3f7f5;  /* Soft sage card surface (discipline icon cards, events band) */
+  --ax-surface-200: #e9f0ec;  /* Muted chip & recessed surface */
+  --ax-border:      #e2eae6;  /* Crisp hairline card & divider border */
+  --ax-border-strong: #cddbd4;/* Input border & hovered hairline */
+
+  /* ---- Typography Colors ---- */
+  --ax-text-900:    #0b1f19;  /* Primary headings */
+  --ax-text-700:    #2e433c;  /* Emphasized body copy */
+  --ax-text-600:    #445a52;  /* Standard body copy */
+  --ax-text-500:    #61766e;  /* Captions, meta labels, timestamps */
+  --ax-text-400:    #84968f;  /* Subtle placeholders */
+  --ax-text-inverse: #ffffff;
+  --ax-text-inverse-muted: rgba(255, 255, 255, 0.80);
+  --ax-text-inverse-subtle: rgba(255, 255, 255, 0.62);
+
+  /* ---- Semantic Feedback Colors (Harmonized) ---- */
+  --ax-star:        #f2b01e;  /* 5-star testimonial rating gold */
+  --ax-warning-bg:  #fef6e6;
+  --ax-warning-ink: #926008;
+  --ax-danger:      #c0392b;
+  --ax-danger-bg:   #fdecea;
+  --ax-info:        #16697a;
+  --ax-info-bg:     #e8f4f6;
+  --ax-success:     #127a5a;
+  --ax-success-bg:  #e5f5ee;
+
+  /* ---- Hero & Section Overlays ---- */
+  --ax-overlay-hero: linear-gradient(
+    95deg,
+    rgba(5, 31, 25, 0.84) 0%,
+    rgba(7, 43, 34, 0.72) 36%,
+    rgba(7, 43, 34, 0.44) 66%,
+    rgba(7, 43, 34, 0.18) 100%
+  );
+  --ax-overlay-banner: linear-gradient(
+    90deg,
+    rgba(5, 31, 25, 0.95) 0%,
+    rgba(7, 43, 34, 0.92) 48%,
+    rgba(7, 43, 34, 0.35) 100%
+  );
+  --ax-overlay-impact: linear-gradient(
+    180deg,
+    rgba(6, 36, 28, 0.90) 0%,
+    rgba(5, 31, 25, 0.93) 100%
+  );
+  --ax-overlay-lawn: linear-gradient(
+    180deg,
+    rgba(5, 31, 25, 0.45) 0%,
+    rgba(5, 31, 25, 0.72) 100%
+  );
+
+  /* ---- Typography Families ---- */
+  --ax-font-sans:   "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --ax-font-serif:  "Playfair Display", Georgia, "Times New Roman", serif;
+  --ax-font-script: "Caveat", "Brush Script MT", cursive;
+
+  /* ---- Fluid Type Scale ---- */
+  --ax-fs-display: clamp(2.15rem, 4.4vw, 3.65rem);
+  --ax-fs-h1:      clamp(1.95rem, 3.6vw, 3.1rem);
+  --ax-fs-h2:      clamp(1.60rem, 2.6vw, 2.35rem);
+  --ax-fs-h3:      clamp(1.22rem, 1.8vw, 1.55rem);
+  --ax-fs-h4:      1.125rem;
+  --ax-fs-lead:    1.05rem;
+  --ax-fs-body:    0.95rem;
+  --ax-fs-sm:      0.86rem;
+  --ax-fs-xs:      0.75rem;
+
+  /* ---- Spacing Scale ---- */
+  --ax-section-py:    clamp(3.75rem, 6.5vw, 5.75rem);
+  --ax-section-py-sm: clamp(2.5rem, 4.2vw, 3.75rem);
+  --ax-header-height: 76px;
+  --ax-container-max: 1280px;
+
+  /* ---- Border Radii ---- */
+  --ax-radius-xs:   6px;
+  --ax-radius-sm:   8px;
+  --ax-radius-md:   12px;
+  --ax-radius-lg:   16px;
+  --ax-radius-xl:   20px;
+  --ax-radius-pill: 999px;
+
+  /* ---- Elevation & Multi-Layered Optical Shadows ---- */
+  --ax-shadow-xs:         0 1px 2px rgba(5, 31, 25, 0.04), 0 4px 12px rgba(7, 43, 34, 0.04);
+  --ax-shadow-sm:         0 1px 3px rgba(5, 31, 25, 0.04), 0 10px 28px -6px rgba(7, 43, 34, 0.08);
+  --ax-shadow-md:         0 2px 6px rgba(5, 31, 25, 0.04), 0 18px 42px -10px rgba(7, 43, 34, 0.12);
+  --ax-shadow-lg:         0 4px 12px rgba(5, 31, 25, 0.06), 0 28px 64px -14px rgba(5, 31, 25, 0.20);
+  --ax-shadow-glass:      0 18px 50px -12px rgba(5, 31, 25, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --ax-shadow-card-hover: 0 4px 12px rgba(5, 31, 25, 0.05), 0 22px 48px -12px rgba(15, 106, 79, 0.18);
+  --ax-shadow-header:     0 8px 30px -6px rgba(5, 31, 25, 0.08);
+  --ax-shadow-btn:        0 1px 2px rgba(5, 31, 25, 0.12), 0 8px 22px -4px rgba(15, 106, 79, 0.34);
+  --ax-shadow-mint:       0 1px 2px rgba(5, 31, 25, 0.14), 0 10px 26px -4px rgba(22, 163, 109, 0.42);
+  --ax-specular:          inset 0 1px 0 rgba(255, 255, 255, 0.72);
+  --ax-glow-emerald:      rgba(22, 163, 109, 0.10);
+
+  /* ---- Transitions ---- */
+  --ax-ease:          cubic-bezier(0.22, 1, 0.36, 1);
+  --ax-dur-fast:      180ms;
+  --ax-dur-base:      280ms;
+  --ax-dur-slow:      460ms;
+
+  /* ---- Z-Index Layers ---- */
+  --ax-z-base:        1;
+  --ax-z-sticky:      1020;
+  --ax-z-header:      1030;
+  --ax-z-dropdown:    1040;
+  --ax-z-modal:       1060;
+  --ax-z-toast:       1080;
+
+  /* ---- Bootstrap 5 Core Overrides ---- */
+  --bs-primary:            var(--ax-emerald-600);
+  --bs-primary-rgb:        15, 106, 79;
+  --bs-secondary:          var(--ax-forest-800);
+  --bs-secondary-rgb:      9, 51, 40;
+  --bs-success:            var(--ax-mint-500);
+  --bs-success-rgb:        22, 163, 109;
+  --bs-body-font-family:   var(--ax-font-sans);
+  --bs-body-color:         var(--ax-text-600);
+  --bs-body-bg:            var(--ax-bg-page);
+  --bs-border-color:       var(--ax-border);
+  --bs-link-color:         var(--ax-emerald-600);
+  --bs-link-hover-color:   var(--ax-emerald-700);
+  --bs-focus-ring-color:   rgba(22, 163, 109, 0.28);
+}
+
+/* ============================================================================
+   DEEP FOREST DARK THEME OVERRIDES
+   Activated via <html data-theme="dark">
+   ============================================================================ */
+[data-theme="dark"] {
+  --ax-bg-page:      #061c16;
+  --ax-bg-card:      #0b2820;
+  --ax-bg-elevated:  #10342a;
+  --ax-surface-50:   #08211a;
+  --ax-surface-100:  #0e2e25;
+  --ax-surface-200:  #143d32;
+  --ax-mint-50:      rgba(22, 163, 109, 0.16);
+  --ax-mint-100:     rgba(86, 219, 166, 0.18);
+  --ax-border:       rgba(148, 219, 190, 0.18);
+  --ax-border-strong:rgba(148, 219, 190, 0.34);
+
+  --ax-text-900:     #f1faf6;
+  --ax-text-700:     #e2f5ed;
+  --ax-text-600:     #c4e3d6;
+  --ax-text-500:     #9fc7b8;
+  --ax-text-400:     #84b0a0;
+  --ax-text-inverse-muted:  rgba(255, 255, 255, 0.86);
+  --ax-text-inverse-subtle: rgba(255, 255, 255, 0.76);
+
+  --ax-emerald-600:  #127c5a;
+  --ax-emerald-700:  #0d6247;
+
+  /* Semantic Status Colors calibrated for Dark Forest Surfaces (WCAG AA/AAA) */
+  --ax-warning-bg:   rgba(245, 158, 11, 0.18);
+  --ax-warning-ink:  #fcd34d;
+  --ax-danger:       #fca5a5;
+  --ax-danger-bg:    rgba(239, 68, 68, 0.18);
+  --ax-info:         #7dd3fc;
+  --ax-info-bg:      rgba(56, 189, 248, 0.16);
+  --ax-success:      #74eab9;
+  --ax-success-bg:   rgba(22, 163, 109, 0.20);
+
+  --ax-shadow-xs:         0 2px 10px rgba(0, 0, 0, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --ax-shadow-sm:         0 10px 28px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --ax-shadow-md:         0 18px 44px rgba(0, 0, 0, 0.46), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --ax-shadow-lg:         0 28px 64px rgba(0, 0, 0, 0.60), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --ax-shadow-glass:      0 20px 54px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --ax-shadow-card-hover: 0 18px 48px rgba(0, 0, 0, 0.50), 0 0 0 1px rgba(86, 219, 166, 0.25);
+  --ax-shadow-header:     0 8px 30px rgba(0, 0, 0, 0.48);
+  --ax-specular:          inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --ax-glow-emerald:      rgba(86, 219, 166, 0.12);
+
+  --bs-body-color:       var(--ax-text-600);
+  --bs-body-bg:          var(--ax-bg-page);
+  --bs-border-color:     var(--ax-border);
+  --bs-emphasis-color:   var(--ax-text-900);
+  --bs-secondary-color:  var(--ax-text-500);
+  --bs-tertiary-bg:      var(--ax-surface-100);
+  --bs-code-color:       #6ee7b7;
+  --bs-link-color:       var(--ax-mint-300);
+  --bs-link-hover-color: var(--ax-white);
+  color-scheme: dark;
+}

@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Login &amp; Sign Up — Antixor Academy</title>
+  <meta name="description" content="Sign in or create your Antixor Academy student account to track enrolled courses, admissions, event RSVPs, and learning guides.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <script>try{if(localStorage.getItem("antixor_edu_v1_theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(_){}</script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Playfair+Display:ital,wght@0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 & Bootstrap Icons 1.11.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Shared Design System + Portal Styles -->
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/animations.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+  <link rel="stylesheet" href="../assets/css/portal.css">
+</head>
+<body class="auth-page" data-root="../" data-page="login">
+  <!-- Clean Topbar -->
+  <header class="auth-topbar">
+    <div class="container d-flex align-items-center justify-content-between gap-2">
+      <a class="brand-lockup" href="../index.html" aria-label="Antixor Academy Home">
+        <img src="../assets/img/logo-shield.svg" alt="Antixor Academy Crest" class="brand-lockup__mark" width="34" height="38" data-theme-logo="true">
+        <span class="brand-lockup__text">
+          <span class="brand-lockup__name">ANTIXOR</span>
+          <span class="brand-lockup__sub">STUDENT PORTAL</span>
+        </span>
+      </a>
+      <div class="d-flex align-items-center gap-2">
+        <button type="button" class="nav-icon-btn theme-toggle-btn" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+          <i class="bi bi-moon-stars" aria-hidden="true"></i>
+        </button>
+        <a href="../index.html" class="btn-ax btn-outline-emerald btn-ax-sm">
+          <i class="bi bi-arrow-left" aria-hidden="true"></i><span class="d-none d-sm-inline">Back to Site</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-xl-10">
+          <!-- Shown only if user is already signed in -->
+          <div id="alreadySignedInBanner" class="ax-panel mb-4 d-none">
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
+              <div>
+                <div class="small text-emerald fw-semibold">Active Session Detected</div>
+                <strong class="text-ink" id="activeUserLabel">Signed in</strong>
+              </div>
+              <div class="d-flex gap-2">
+                <a href="index.html" class="btn-ax btn-emerald btn-ax-sm"><span>Open Dashboard</span><i class="bi bi-arrow-right btn-arrow"></i></a>
+                <button type="button" class="btn-ax btn-outline-emerald btn-ax-sm" id="switchAccountBtn">Sign Out</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="auth-card">
+            <div class="row g-0">
+              <!-- Left Brand Visual Column -->
+              <div class="col-lg-5 d-none d-lg-block">
+                <div class="auth-visual">
+                  <img src="../assets/img/hero-campus-student.jpg" alt="" class="auth-visual__bg">
+                  <div class="position-relative">
+                    <span class="eyebrow eyebrow--inverse">Student Portal</span>
+                    <h1 class="h2 text-white mb-3">Your Learning Journey in <span class="text-accent-italic text-mint">One Place</span></h1>
+                    <p class="small mb-0" style="color:rgba(255,255,255,0.82);line-height:1.6;">Sign in to track course progress, view admission status, manage event RSVPs, bookmark study guides, and message admissions mentors.</p>
+                  </div>
+
+                  <ul class="auth-visual__list position-relative my-4">
+                    <li><i class="bi bi-check-circle-fill"></i><span>Track enrolled courses &amp; lesson milestones</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>Live admission status synced with Admissions desk</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>Manage workshop RSVPs &amp; saved study resources</span></li>
+                    <li><i class="bi bi-check-circle-fill"></i><span>Direct mentor support &amp; profile management</span></li>
+                  </ul>
+
+                  <div class="position-relative pt-3 border-top border-light border-opacity-25 small" style="color:rgba(255,255,255,0.75);">
+                    <strong class="text-white">Need help signing in?</strong><br>
+                    Call <a href="tel:+914428154490" class="text-mint text-decoration-none">+91 44 2815 4490</a> or chat via
+                    <a href="https://wa.me/914428154490?text=Hello%20Antixor%20Academy%2C%20I%20need%20help%20accessing%20my%20student%20portal." target="_blank" rel="noopener noreferrer" class="text-mint text-decoration-none">WhatsApp</a>.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Interactive Auth Form Column -->
+              <div class="col-lg-7">
+                <div class="auth-form-pane">
+                  <div class="auth-tabs" role="tablist" aria-label="Authentication mode">
+                    <button type="button" class="auth-tab is-active" id="tabLoginBtn" role="tab" aria-selected="true" aria-controls="loginPanel">Sign In</button>
+                    <button type="button" class="auth-tab" id="tabSignupBtn" role="tab" aria-selected="false" aria-controls="signupPanel">Create Account</button>
+                  </div>
+
+                  <div id="authErrorAlert" class="alert alert-danger d-none small py-2 mb-3" role="alert"></div>
+
+                  <!-- SIGN IN FORM -->
+                  <div id="loginPanel" role="tabpanel" aria-labelledby="tabLoginBtn">
+                    <h2 class="h4 mb-1">Welcome Back</h2>
+                    <p class="small text-muted-ax mb-3">Enter your registered email and password to sign in and return to the home page.</p>
+
+                    <form id="loginForm" class="needs-validation" novalidate autocomplete="off">
+                      <div class="mb-3">
+                        <label class="form-label" for="loginEmail">Email Address *</label>
+                        <input type="email" id="loginEmail" class="form-control" placeholder="student@antixoracademy.edu" autocomplete="off" required>
+                        <div class="invalid-feedback">Please enter a valid email address.</div>
+                      </div>
+                      <div class="mb-2">
+                        <div class="d-flex justify-content-between align-items-center mb-1">
+                          <label class="form-label mb-0" for="loginPassword">Password *</label>
+                          <button type="button" class="btn btn-link p-0 small text-decoration-none" data-bs-toggle="modal" data-bs-target="#forgotPwModal">Forgot Password?</button>
+                        </div>
+                        <div class="pw-field">
+                          <input type="password" id="loginPassword" class="form-control" placeholder="Enter your password" autocomplete="off" required>
+                          <button type="button" class="pw-toggle" data-toggle-pw="loginPassword" aria-label="Show password"><i class="bi bi-eye"></i></button>
+                        </div>
+                        <div class="invalid-feedback">Please enter your password.</div>
+                      </div>
+                      <div class="form-check my-3">
+                        <input class="form-check-input" type="checkbox" id="loginRemember" checked>
+                        <label class="form-check-label small" for="loginRemember">Keep me signed in on this browser</label>
+                      </div>
+                      <button type="submit" class="btn-ax btn-emerald btn-ax-lg w-100">
+                        <span>Sign In</span>
+                        <i class="bi bi-arrow-right btn-arrow"></i>
+                      </button>
+                    </form>
+
+                  </div>
+
+                  <!-- SIGN UP FORM -->
+                  <div id="signupPanel" class="d-none" role="tabpanel" aria-labelledby="tabSignupBtn">
+                    <h2 class="h4 mb-1">Create Student Account</h2>
+                    <p class="small text-muted-ax mb-3">Register in under a minute to manage courses, applications, and study guides.</p>
+
+                    <form id="signupForm" class="needs-validation" novalidate autocomplete="off">
+                      <div class="row g-3">
+                        <div class="col-md-6">
+                          <label class="form-label" for="regName">Full Name *</label>
+                          <input type="text" id="regName" class="form-control" placeholder="e.g. Meera Sundar" minlength="2" required>
+                          <div class="invalid-feedback">Please enter your full name.</div>
+                        </div>
+                        <div class="col-md-6">
+                          <label class="form-label" for="regPhone">Phone Number</label>
+                          <input type="tel" id="regPhone" class="form-control" placeholder="+91 98400 00000">
+                        </div>
+                        <div class="col-md-6">
+                          <label class="form-label" for="regEmail">Email Address *</label>
+                          <input type="email" id="regEmail" class="form-control" placeholder="you@example.com" autocomplete="off" required>
+                          <div class="invalid-feedback">Enter a valid email address.</div>
+                        </div>
+                        <div class="col-md-6">
+                          <label class="form-label" for="regQual">Current Grade / Qualification</label>
+                          <input type="text" id="regQual" class="form-control" placeholder="e.g. Class 12 / B.Sc.">
+                        </div>
+                        <div class="col-md-6">
+                          <label class="form-label" for="regPassword">Password *</label>
+                          <div class="pw-field">
+                            <input type="password" id="regPassword" class="form-control" placeholder="Min. 6 characters" minlength="6" autocomplete="off" required>
+                            <button type="button" class="pw-toggle" data-toggle-pw="regPassword" aria-label="Show password"><i class="bi bi-eye"></i></button>
+                          </div>
+                          <div class="pw-strength"><div class="pw-strength__bar" id="pwStrengthBar"></div></div>
+                          <small class="text-muted-ax" id="pwStrengthLabel" style="font-size:0.74rem;">Use letters, numbers &amp; symbols</small>
+                        </div>
+                        <div class="col-md-6">
+                          <label class="form-label" for="regConfirm">Confirm Password *</label>
+                          <div class="pw-field">
+                            <input type="password" id="regConfirm" class="form-control" placeholder="Re-enter password" minlength="6" autocomplete="off" required>
+                            <button type="button" class="pw-toggle" data-toggle-pw="regConfirm" aria-label="Show password"><i class="bi bi-eye"></i></button>
+                          </div>
+                          <div class="invalid-feedback">Passwords must match.</div>
+                        </div>
+                        <div class="col-12">
+                          <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="regTerms" required>
+                            <label class="form-check-label small" for="regTerms">I agree to Antixor Academy's Terms of Use and Privacy Notice.</label>
+                            <div class="invalid-feedback">Please accept the terms to continue.</div>
+                          </div>
+                        </div>
+                        <div class="col-12">
+                          <button type="submit" class="btn-ax btn-emerald btn-ax-lg w-100">
+                            <span>Create Account &amp; Continue</span>
+                            <i class="bi bi-arrow-right btn-arrow"></i>
+                          </button>
+                        </div>
+                      </div>
+                    </form>
+                  </div>
+
+                  <!-- Social Login / Sign Up (shared across both tabs) -->
+                  <div class="auth-social-block pt-4 mt-4 border-top border-ax">
+                    <div class="auth-divider"><span id="socialDividerLabel">or continue with</span></div>
+                    <div class="row g-2">
+                      <div class="col-6">
+                        <button type="button" class="btn-social-login w-100" data-social-provider="google" aria-label="Continue with Google" title="Continue with Google">
+                          <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                            <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+                            <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+                            <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+                            <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+                          </svg>
+                          <span>Google</span>
+                        </button>
+                      </div>
+                      <div class="col-6">
+                        <button type="button" class="btn-social-login w-100" data-social-provider="facebook" aria-label="Continue with Facebook" title="Continue with Facebook">
+                          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <circle cx="12" cy="12" r="12" fill="#1877F2"/>
+                            <path fill="#FFFFFF" d="M16.6 3.8L16.6 6.55L14.7 6.55C14.25 6.55 14 6.83 14 7.3L14 9L16.65 9L16.22 11.8L14 11.8L14 21.6L10.45 21.6L10.45 11.8L7.6 11.8L7.6 9L10.45 9L10.45 7.3C10.45 5.1 11.75 3.8 14.15 3.8Z"/>
+                          </svg>
+                          <span>Facebook</span>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="pt-3 mt-4 border-top border-ax d-flex flex-wrap align-items-center justify-content-between gap-2 small text-muted-ax">
+                    <span>Are you a staff member?</span>
+                    <a href="../admin/index.html" class="link-arrow small"><span>Open Admin Console</span><i class="bi bi-box-arrow-up-right"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Forgot Password Modal -->
+  <div class="modal fade" id="forgotPwModal" tabindex="-1" aria-labelledby="forgotPwLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="h5 mb-0" id="forgotPwLabel">Reset Account Password</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form id="forgotPwForm" class="needs-validation" novalidate>
+          <div class="modal-body p-4">
+            <p class="small text-muted-ax mb-3">Enter your registered email and choose a new password to regain access.</p>
+            <div id="forgotError" class="alert alert-danger d-none small py-2 mb-3"></div>
+            <div class="mb-3">
+              <label class="form-label" for="fpEmail">Registered Email *</label>
+              <input type="email" id="fpEmail" class="form-control" placeholder="student@antixoracademy.edu" required>
+            </div>
+            <div class="mb-0">
+              <label class="form-label" for="fpNewPw">New Password *</label>
+              <input type="password" id="fpNewPw" class="form-control" placeholder="Minimum 6 characters" minlength="6" required>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn-ax btn-outline-emerald btn-ax-sm" data-bs-dismiss="modal">Cancel</button>
+            <button type="submit" class="btn-ax btn-emerald btn-ax-sm">Update Password</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/storage.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/ui.js"></script>
+  <script src="../assets/js/auth.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const AX = window.AX;
+      const tabLogin = document.getElementById("tabLoginBtn");
+      const tabSignup = document.getElementById("tabSignupBtn");
+      const loginPanel = document.getElementById("loginPanel");
+      const signupPanel = document.getElementById("signupPanel");
+      const errBox = document.getElementById("authErrorAlert");
+      const socialDividerLabel = document.getElementById("socialDividerLabel");
+      const homeHref = (document.body.getAttribute("data-root") || "../") + "index.html";
+
+      function showError(msg) {
+        if (!msg) {
+          errBox.classList.add("d-none");
+          errBox.textContent = "";
+          return;
+        }
+        errBox.textContent = msg;
+        errBox.classList.remove("d-none");
+      }
+
+      function setMode(mode) {
+        const isSignup = mode === "signup";
+        tabLogin.classList.toggle("is-active", !isSignup);
+        tabLogin.setAttribute("aria-selected", !isSignup ? "true" : "false");
+        tabSignup.classList.toggle("is-active", isSignup);
+        tabSignup.setAttribute("aria-selected", isSignup ? "true" : "false");
+        loginPanel.classList.toggle("d-none", isSignup);
+        signupPanel.classList.toggle("d-none", !isSignup);
+        if (socialDividerLabel) socialDividerLabel.textContent = isSignup ? "or sign up with" : "or continue with";
+        showError("");
+      }
+
+      tabLogin.addEventListener("click", function () { setMode("login"); });
+      tabSignup.addEventListener("click", function () { setMode("signup"); });
+
+      try {
+        if (new URLSearchParams(window.location.search).get("mode") === "signup") {
+          setMode("signup");
+        }
+      } catch (_) {}
+
+      /* Active session hint */
+      const activeUser = AX.auth.getCurrentUser();
+      if (activeUser) {
+        document.getElementById("activeUserLabel").textContent = activeUser.name + " (" + activeUser.email + ")";
+        document.getElementById("alreadySignedInBanner").classList.remove("d-none");
+        document.getElementById("switchAccountBtn").addEventListener("click", function () {
+          AX.auth.logout();
+          document.getElementById("alreadySignedInBanner").classList.add("d-none");
+          AX.ui.toast("Signed out successfully.");
+        });
+      }
+
+      /* Password visibility toggles */
+      document.querySelectorAll("[data-toggle-pw]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const inp = document.getElementById(btn.getAttribute("data-toggle-pw"));
+          if (!inp) return;
+          const show = inp.type === "password";
+          inp.type = show ? "text" : "password";
+          btn.querySelector("i").className = show ? "bi bi-eye-slash" : "bi bi-eye";
+          btn.setAttribute("aria-label", show ? "Hide password" : "Show password");
+        });
+      });
+
+      /* Password strength meter */
+      const regPw = document.getElementById("regPassword");
+      const bar = document.getElementById("pwStrengthBar");
+      const lbl = document.getElementById("pwStrengthLabel");
+      regPw.addEventListener("input", function () {
+        const v = regPw.value;
+        let score = 0;
+        if (v.length >= 6) score++;
+        if (/[A-Z]/.test(v) && /[a-z]/.test(v)) score++;
+        if (/\d/.test(v)) score++;
+        if (/[^A-Za-z0-9]/.test(v)) score++;
+        const widths = ["0%", "28%", "55%", "80%", "100%"];
+        const colors = ["transparent", "#c0392b", "#d97706", "#16a36d", "#0f6a4f"];
+        const labels = ["Use letters, numbers & symbols", "Weak password", "Fair password", "Good password", "Strong password"];
+        bar.style.width = widths[score];
+        bar.style.backgroundColor = colors[score];
+        lbl.textContent = labels[score];
+      });
+
+      /* Login submit */
+      document.getElementById("loginForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        showError("");
+        const email = document.getElementById("loginEmail").value;
+        const pw = document.getElementById("loginPassword").value;
+        const remember = document.getElementById("loginRemember").checked;
+        const res = AX.auth.login(email, pw, remember);
+        if (!res.ok) {
+          showError(res.error);
+          return;
+        }
+        AX.ui.toast("Welcome back, " + res.user.name + "! Redirecting to home...");
+        window.setTimeout(function () { window.location.href = homeHref; }, 350);
+      });
+
+      /* Social Login / Sign Up (Google & Facebook) */
+      document.querySelectorAll("[data-social-provider]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const provider = btn.getAttribute("data-social-provider");
+          const label = provider === "google" ? "Google" : "Facebook";
+          const originalHtml = btn.innerHTML;
+          showError("");
+          btn.disabled = true;
+          btn.innerHTML = '<span class="spinner-border spinner-border-sm" aria-hidden="true"></span><span>Connecting...</span>';
+
+          window.setTimeout(function () {
+            const res = AX.auth.loginWithProvider(provider, true);
+            if (!res.ok) {
+              btn.disabled = false;
+              btn.innerHTML = originalHtml;
+              showError(res.error);
+              return;
+            }
+            AX.ui.toast("Signed in with " + label + "! Redirecting to home...");
+            window.setTimeout(function () { window.location.href = homeHref; }, 400);
+          }, 300);
+        });
+      });
+
+      /* Sign Up submit */
+      document.getElementById("signupForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        showError("");
+        const form = e.target;
+        const pw = document.getElementById("regPassword").value;
+        const cf = document.getElementById("regConfirm");
+        cf.setCustomValidity(pw !== cf.value ? "Passwords do not match" : "");
+        if (!form.checkValidity()) {
+          form.classList.add("was-validated");
+          return;
+        }
+        const res = AX.auth.register({
+          name: document.getElementById("regName").value,
+          email: document.getElementById("regEmail").value,
+          phone: document.getElementById("regPhone").value,
+          qualification: document.getElementById("regQual").value,
+          password: pw
+        });
+        if (!res.ok) {
+          showError(res.error);
+          return;
+        }
+        AX.ui.toast("Account created! Redirecting to home...");
+        window.setTimeout(function () { window.location.href = homeHref; }, 400);
+      });
+
+      /* Forgot password reset */
+      document.getElementById("forgotPwForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        const fpErr = document.getElementById("forgotError");
+        fpErr.classList.add("d-none");
+        const email = document.getElementById("fpEmail").value;
+        const newPw = document.getElementById("fpNewPw").value;
+        const res = AX.auth.resetPasswordByEmail(email, newPw);
+        if (!res.ok) {
+          fpErr.textContent = res.error;
+          fpErr.classList.remove("d-none");
+          return;
+        }
+        window.bootstrap.Modal.getOrCreateInstance(document.getElementById("forgotPwModal")).hide();
+        document.getElementById("loginEmail").value = email.trim();
+        document.getElementById("loginPassword").value = "";
+        setMode("login");
+        AX.ui.toast("Password updated! Please sign in with your new password.");
+      });
+    })();
+  </script>
+</body>
+</html>

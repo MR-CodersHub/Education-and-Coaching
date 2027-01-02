@@ -1,0 +1,397 @@
+/* ============================================================================
+   ANTIXOR ACADEMY — STUDENT PORTAL & AUTH STYLES
+   Strictly reuses existing Forest Green & White / Deep Forest Dark tokens.
+   ============================================================================ */
+
+/* Auth Split Shell (portal/login.html) */
+.auth-page {
+  min-height: 100vh;
+  background-color: var(--ax-surface-50);
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-topbar {
+  padding: 1rem 0;
+  background: var(--ax-bg-card);
+  border-bottom: 1px solid var(--ax-border);
+}
+
+.auth-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: clamp(2rem, 5vw, 3.5rem) 0;
+}
+
+.auth-card {
+  background: var(--ax-bg-card);
+  border: 1px solid var(--ax-border);
+  border-radius: var(--ax-radius-xl);
+  overflow: hidden;
+  box-shadow: var(--ax-shadow-lg);
+}
+
+.auth-visual {
+  position: relative;
+  background:
+    radial-gradient(circle at 15% 15%, rgba(22, 163, 109, 0.25), transparent 45%),
+    linear-gradient(155deg, var(--ax-forest-950) 0%, var(--ax-forest-850) 58%, var(--ax-emerald-700) 100%);
+  color: var(--ax-white);
+  padding: clamp(2rem, 4vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  overflow: hidden;
+}
+
+.auth-visual h1,
+.auth-visual h2,
+.auth-visual h3,
+.auth-visual .h1,
+.auth-visual .h2,
+.auth-visual .h3 {
+  color: var(--ax-white);
+}
+
+.auth-visual .text-mint {
+  color: var(--ax-mint-300);
+}
+
+.auth-visual a.text-mint:hover {
+  color: var(--ax-white);
+}
+
+.auth-visual__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.16;
+  pointer-events: none;
+}
+
+.auth-visual__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.8rem;
+}
+
+.auth-visual__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.auth-visual__list i {
+  color: var(--ax-mint-300);
+  margin-top: 2px;
+  font-size: 1rem;
+}
+
+.auth-form-pane {
+  padding: clamp(1.75rem, 4vw, 3rem);
+}
+
+.auth-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.35rem;
+  padding: 0.32rem;
+  background: var(--ax-surface-100);
+  border: 1px solid var(--ax-border);
+  border-radius: var(--ax-radius-md);
+  margin-bottom: 1.5rem;
+}
+
+.auth-tab {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--ax-text-600);
+  font-family: var(--ax-font-sans);
+  font-size: clamp(0.8rem, 2.5vw, 0.9rem);
+  font-weight: 700;
+  padding: 0.62rem 0.6rem;
+  border-radius: var(--ax-radius-sm);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color var(--ax-dur-fast) var(--ax-ease), color var(--ax-dur-fast) var(--ax-ease);
+}
+
+.auth-tab.is-active {
+  background: var(--ax-emerald-600);
+  color: var(--ax-white);
+  box-shadow: var(--ax-shadow-xs);
+}
+
+.pw-field {
+  position: relative;
+}
+
+.pw-field .form-control {
+  padding-right: 2.7rem;
+}
+
+.pw-toggle {
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 34px;
+  height: 34px;
+  border: 0;
+  background: transparent;
+  color: var(--ax-text-500);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: var(--ax-radius-xs);
+}
+
+.pw-toggle:hover {
+  color: var(--ax-emerald-600);
+}
+
+.pw-strength {
+  height: 5px;
+  border-radius: var(--ax-radius-pill);
+  background: var(--ax-surface-200);
+  overflow: hidden;
+  margin-top: 0.45rem;
+}
+
+.pw-strength__bar {
+  height: 100%;
+  width: 0;
+  border-radius: var(--ax-radius-pill);
+  transition: width 220ms var(--ax-ease), background-color 220ms var(--ax-ease);
+}
+
+.auth-hint-box {
+  background: var(--ax-surface-50);
+  border: 1px solid var(--ax-border);
+  border-radius: var(--ax-radius-sm);
+  padding: 0.72rem 0.9rem;
+  font-size: 0.8rem;
+}
+
+.auth-hint-box code {
+  color: var(--ax-emerald-700);
+  font-weight: 600;
+}
+
+[data-theme="dark"] .auth-hint-box code {
+  color: var(--ax-mint-300);
+}
+
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 0.85rem;
+  color: var(--ax-text-500);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: lowercase;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--ax-border);
+}
+
+.btn-social-login {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 44px;
+  padding: 0.55rem 0.85rem;
+  background: #ffffff;
+  color: #2e433c;
+  border: 1px solid #d5ded9;
+  border-radius: var(--ax-radius-sm);
+  font-family: var(--ax-font-sans);
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: background-color var(--ax-dur-fast) var(--ax-ease), border-color var(--ax-dur-fast) var(--ax-ease), box-shadow var(--ax-dur-fast) var(--ax-ease), transform var(--ax-dur-fast) var(--ax-ease);
+}
+
+.btn-social-login svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.btn-social-login:hover:not(:disabled) {
+  background: #f6faf8;
+  border-color: #aebdb5;
+  box-shadow: var(--ax-shadow-xs);
+  transform: translateY(-1px);
+}
+
+.btn-social-login:focus-visible {
+  outline: 2px solid var(--ax-mint-500);
+  outline-offset: 2px;
+}
+
+.btn-social-login:disabled {
+  opacity: 0.78;
+  cursor: wait;
+}
+
+/* Keep sidebar labels left-aligned beside icons, count badges flush right */
+#portalDesktopNav .admin-nav-btn,
+#portalMobileNav .admin-nav-btn {
+  justify-content: flex-start;
+}
+
+#portalDesktopNav .admin-nav-btn > span:not(.admin-nav-count),
+#portalMobileNav .admin-nav-btn > span:not(.admin-nav-count) {
+  flex: 1 1 auto;
+  text-align: left;
+  min-width: 0;
+}
+
+/* User Dashboard Helpers (reuses admin.css shell/sidebar/topbar) */
+.portal-welcome {
+  position: relative;
+  border-radius: var(--ax-radius-lg);
+  padding: clamp(1.35rem, 3vw, 2rem);
+  background:
+    radial-gradient(circle at 88% 18%, rgba(86, 219, 166, 0.22), transparent 44%),
+    linear-gradient(130deg, var(--ax-forest-950) 0%, var(--ax-forest-850) 60%, var(--ax-emerald-700) 100%);
+  color: var(--ax-white);
+  overflow: hidden;
+  border: 1px solid var(--ax-border);
+}
+
+.portal-welcome h1,
+.portal-welcome h2,
+.portal-welcome h3,
+.portal-welcome .h4 {
+  color: var(--ax-white);
+}
+
+.portal-avatar-lg {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--ax-emerald-600);
+  color: var(--ax-white);
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.portal-avatar-sm {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--ax-emerald-600);
+  color: var(--ax-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.portal-progress {
+  height: 8px;
+  border-radius: var(--ax-radius-pill);
+  background: var(--ax-surface-200);
+  overflow: hidden;
+}
+
+.portal-progress__fill {
+  height: 100%;
+  border-radius: var(--ax-radius-pill);
+  background: var(--ax-emerald-600);
+  transition: width 260ms var(--ax-ease);
+}
+
+.portal-course-card {
+  background: var(--ax-bg-card);
+  border: 1px solid var(--ax-border);
+  border-radius: var(--ax-radius-lg);
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--ax-shadow-xs);
+}
+
+.portal-course-card__img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+.portal-course-card__body {
+  padding: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.portal-user-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0.65rem 0.25rem 0.25rem;
+  border-radius: var(--ax-radius-pill);
+  background: var(--ax-surface-100);
+  border: 1px solid var(--ax-border);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ax-text-900);
+}
+
+/* Dark Mode Portal Contrast Refinements */
+[data-theme="dark"] .pw-toggle:hover {
+  color: var(--ax-mint-300);
+}
+
+[data-theme="dark"] .portal-progress__fill {
+  background: var(--ax-mint-400);
+}
+
+[data-theme="dark"] .portal-avatar-lg,
+[data-theme="dark"] .portal-avatar-sm {
+  border-color: rgba(86, 219, 166, 0.35);
+}
+
+@media (max-width: 575.98px) {
+  .portal-user-chip span {
+    display: none;
+  }
+  .portal-user-chip {
+    padding: 0.15rem;
+  }
+  #adminTopbarTitle {
+    font-size: 1rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}

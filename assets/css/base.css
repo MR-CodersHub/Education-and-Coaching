@@ -1,0 +1,227 @@
+/* ============================================================================
+   ANTIXOR ACADEMY — BASE STYLES & UTILITIES
+   Phase 1: Project Setup & Design System
+   ============================================================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--ax-header-height) + 16px);
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--ax-font-sans);
+  font-size: var(--ax-fs-body);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  line-height: 1.66;
+  color: var(--ax-text-600);
+  background-color: var(--ax-bg-page);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+  margin: 0;
+}
+
+/* Prevent accidental overflow from media or embeds */
+img,
+svg,
+video,
+iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+img {
+  display: block;
+}
+
+/* Heading Hierarchy */
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: var(--ax-font-sans);
+  color: var(--ax-text-900);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.024em;
+  text-wrap: balance;
+  margin-top: 0;
+}
+
+h1, .h1 { font-size: var(--ax-fs-h1); font-weight: 800; letter-spacing: -0.032em; }
+h2, .h2 { font-size: var(--ax-fs-h2); font-weight: 700; letter-spacing: -0.026em; }
+h3, .h3 { font-size: var(--ax-fs-h3); font-weight: 700; letter-spacing: -0.018em; }
+h4, .h4 { font-size: var(--ax-fs-h4); font-weight: 700; letter-spacing: -0.012em; }
+
+p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+a {
+  color: var(--ax-emerald-600);
+  text-decoration: none;
+  transition: color var(--ax-dur-fast) var(--ax-ease);
+}
+
+a:hover {
+  color: var(--ax-emerald-700);
+}
+
+[data-theme="dark"] a:not(.btn-ax):not(.btn):not(.discipline-card):not(.program-card):not(.news-card):not(.nav-link):not(.dropdown-item):not(.mobile-nav-link):not(.social-circle):not(.scroll-top-btn) {
+  color: var(--ax-mint-300);
+}
+
+[data-theme="dark"] a:not(.btn-ax):not(.btn):not(.discipline-card):not(.program-card):not(.news-card):not(.nav-link):not(.dropdown-item):not(.mobile-nav-link):not(.social-circle):not(.scroll-top-btn):hover {
+  color: var(--ax-white);
+}
+
+/* Accessible Focus Ring */
+:focus-visible {
+  outline: 2px solid var(--ax-mint-500);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Skip to Content Link */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 2000;
+  background: var(--ax-forest-900);
+  color: var(--ax-white);
+  padding: 10px 18px;
+  border-radius: var(--ax-radius-sm);
+  font-size: var(--ax-fs-sm);
+  font-weight: 600;
+  transition: top var(--ax-dur-fast) var(--ax-ease);
+}
+
+.skip-link:focus {
+  top: 16px;
+  color: var(--ax-white);
+}
+
+/* Container Refinements */
+.container {
+  max-width: var(--ax-container-max);
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+/* Section Rhythm */
+.section-pad {
+  padding-top: var(--ax-section-py);
+  padding-bottom: var(--ax-section-py);
+}
+
+.section-pad-sm {
+  padding-top: var(--ax-section-py-sm);
+  padding-bottom: var(--ax-section-py-sm);
+}
+
+/* Brand Surface Utilities */
+.bg-forest-950 { background-color: var(--ax-forest-950) !important; color: var(--ax-text-inverse); }
+.bg-forest-900 { background-color: var(--ax-forest-900) !important; color: var(--ax-text-inverse); }
+.bg-forest-850 { background-color: var(--ax-forest-850) !important; color: var(--ax-text-inverse); }
+.bg-forest-800 { background-color: var(--ax-forest-800) !important; color: var(--ax-text-inverse); }
+.bg-surface-50 { background-color: var(--ax-surface-50) !important; }
+.bg-surface-100 { background-color: var(--ax-surface-100) !important; }
+.bg-mint-50     { background-color: var(--ax-mint-50) !important; }
+
+/* Brand Typography Helpers */
+.text-forest   { color: var(--ax-forest-850) !important; }
+.text-emerald  { color: var(--ax-emerald-600) !important; }
+.text-mint     { color: var(--ax-mint-300) !important; }
+.text-ink      { color: var(--ax-text-900) !important; }
+.text-muted-ax { color: var(--ax-text-500) !important; }
+
+.text-accent-italic {
+  font-family: var(--ax-font-serif);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.text-script {
+  font-family: var(--ax-font-script);
+  font-weight: 600;
+  display: inline-block;
+  text-align: center;
+  line-height: 1.02;
+  letter-spacing: 0.015em;
+  text-shadow: 0 2px 12px rgba(5, 31, 25, 0.65), 0 6px 24px rgba(5, 31, 25, 0.42);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.border-ax {
+  border-color: var(--ax-border) !important;
+}
+
+.rounded-ax-sm { border-radius: var(--ax-radius-sm) !important; }
+.rounded-ax-md { border-radius: var(--ax-radius-md) !important; }
+.rounded-ax-lg { border-radius: var(--ax-radius-lg) !important; }
+.rounded-ax-xl { border-radius: var(--ax-radius-xl) !important; }
+
+.shadow-ax-sm { box-shadow: var(--ax-shadow-sm) !important; }
+.shadow-ax-md { box-shadow: var(--ax-shadow-md) !important; }
+.shadow-ax-lg { box-shadow: var(--ax-shadow-lg) !important; }
+
+/* Clean Scrollbars */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ax-surface-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b7c8c0;
+  border-radius: var(--ax-radius-pill);
+  border: 2px solid var(--ax-surface-100);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ax-emerald-600);
+}
+
+/* Selection */
+::selection {
+  background: var(--ax-mint-100);
+  color: var(--ax-forest-950);
+}
+
+/* Reduced Motion Respect */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

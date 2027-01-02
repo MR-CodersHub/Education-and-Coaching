@@ -1,0 +1,459 @@
+/* ============================================================================
+   ANTIXOR ACADEMY — HOMEPAGE STYLES
+   Phase 2: Exact layout & visual hierarchy matching approved-ui-reference
+   ============================================================================ */
+
+/* ---- Hero Section ---- */
+.hero-home {
+  position: relative;
+  min-height: clamp(540px, 76vh, 690px);
+  display: flex;
+  align-items: center;
+  background-color: var(--ax-forest-950);
+  color: var(--ax-white);
+  overflow: hidden;
+  isolation: isolate;
+  padding: clamp(3.5rem, 6.5vw, 5.5rem) 0 clamp(6rem, 8.5vw, 7.6rem);
+}
+
+.hero-home::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 18% 28%, rgba(22, 163, 109, 0.18), transparent 46%),
+    linear-gradient(rgba(255, 255, 255, 0.022) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
+  background-size: 100% 100%, 48px 48px, 48px 48px;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.hero-live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.42rem 0.9rem 0.42rem 0.68rem;
+  border-radius: var(--ax-radius-pill);
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: rgba(255, 255, 255, 0.94);
+  margin-bottom: 1.15rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+.hero-live-pill__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ax-mint-300);
+  box-shadow: 0 0 0 0 rgba(86, 219, 166, 0.7);
+  animation: axLivePulse 2.1s infinite;
+  flex-shrink: 0;
+}
+
+@keyframes axLivePulse {
+  0%   { box-shadow: 0 0 0 0 rgba(86, 219, 166, 0.7); }
+  70%  { box-shadow: 0 0 0 8px rgba(86, 219, 166, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(86, 219, 166, 0); }
+}
+
+.hero-home__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 68% 22%;
+  z-index: -2;
+}
+
+.hero-home::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    94deg,
+    rgba(5, 31, 25, 0.94) 0%,
+    rgba(7, 43, 34, 0.84) 36%,
+    rgba(7, 43, 34, 0.34) 64%,
+    rgba(7, 43, 34, 0.12) 100%
+  );
+  z-index: -1;
+}
+
+.hero-home__title {
+  font-size: var(--ax-fs-display);
+  font-weight: 800;
+  line-height: 1.09;
+  letter-spacing: -0.028em;
+  color: var(--ax-white);
+  margin-bottom: 1.15rem;
+}
+
+.hero-home__title .text-accent-italic {
+  font-size: 1.14em;
+  font-weight: 500;
+  color: var(--ax-mint-300);
+  display: inline-block;
+  margin-left: 0.08em;
+}
+
+.hero-home__subtitle {
+  font-size: clamp(0.95rem, 1.3vw, 1.06rem);
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.86);
+  max-width: 500px;
+  margin-bottom: 1.9rem;
+}
+
+.hero-home__script {
+  position: absolute;
+  right: clamp(1rem, 2.4vw, 2.75rem);
+  bottom: clamp(4.8rem, 7.6vw, 6.25rem);
+  max-width: 158px;
+  font-family: var(--ax-font-script);
+  font-weight: 600;
+  font-size: clamp(1.55rem, 2.1vw, 2.05rem);
+  color: rgba(255, 255, 255, 0.95);
+  text-align: center;
+  text-wrap: balance;
+  transform: rotate(-7deg);
+  text-shadow: 0 2px 12px rgba(5, 31, 25, 0.78), 0 8px 24px rgba(5, 31, 25, 0.52);
+  pointer-events: none;
+  line-height: 1.0;
+  z-index: 2;
+}
+
+/* ---- Explore Academic Programs Visual ---- */
+.hands-on-media {
+  position: relative;
+  border-radius: var(--ax-radius-lg);
+  overflow: visible;
+}
+
+.hands-on-media::before {
+  content: "";
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  width: 55%;
+  height: 62%;
+  border-radius: var(--ax-radius-xl);
+  border: 1px solid var(--ax-border-strong);
+  background: linear-gradient(135deg, var(--ax-mint-50), transparent);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hands-on-media__frame {
+  position: relative;
+  z-index: 1;
+  border-radius: var(--ax-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--ax-shadow-lg);
+  border: 1px solid var(--ax-border);
+  aspect-ratio: 16 / 10;
+  background: var(--ax-surface-200);
+}
+
+.hands-on-media__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hands-on-media__badge {
+  position: absolute;
+  left: -18px;
+  bottom: 20px;
+  z-index: 3;
+}
+
+/* 5-Column Discipline Grid (lg+) */
+.discipline-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+/* ---- Dark Forest "Find the Right Path" Banner ---- */
+.path-banner {
+  position: relative;
+  background-color: var(--ax-forest-900);
+  color: var(--ax-white);
+  overflow: hidden;
+  isolation: isolate;
+  padding: clamp(3.25rem, 5.5vw, 4.75rem) 0;
+}
+
+.path-banner__bg {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 60%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% 20%;
+  z-index: -2;
+}
+
+.path-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    var(--ax-forest-900) 0%,
+    rgba(6, 36, 28, 0.96) 44%,
+    rgba(6, 36, 28, 0.48) 70%,
+    rgba(6, 36, 28, 0.14) 100%
+  );
+  z-index: -1;
+}
+
+.path-banner__script {
+  position: absolute;
+  top: clamp(1.15rem, 2.2vw, 1.9rem);
+  right: clamp(1.1rem, 2.5vw, 2.5rem);
+  max-width: 190px;
+  font-family: var(--ax-font-script);
+  font-weight: 600;
+  font-size: clamp(1.6rem, 2.2vw, 2.15rem);
+  color: rgba(255, 255, 255, 0.96);
+  text-align: center;
+  transform: rotate(-6deg);
+  text-shadow: 0 2px 12px rgba(5, 31, 25, 0.80), 0 8px 26px rgba(5, 31, 25, 0.56);
+  pointer-events: none;
+  line-height: 0.98;
+  z-index: 2;
+}
+
+.path-tabs-wrap {
+  margin-top: -1.75rem;
+  position: relative;
+  z-index: 4;
+}
+
+/* ---- 50/50 Edge-to-Edge About Split Band ---- */
+.about-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 460px;
+}
+
+.about-split__media {
+  position: relative;
+  min-height: 360px;
+  overflow: hidden;
+  background: var(--ax-forest-950);
+}
+
+.about-split__media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-split__content {
+  position: relative;
+  background:
+    radial-gradient(circle at 88% 18%, rgba(22, 163, 109, 0.22), transparent 44%),
+    linear-gradient(145deg, var(--ax-forest-850) 0%, var(--ax-forest-800) 60%, var(--ax-forest-750) 100%);
+  color: var(--ax-white);
+  padding: clamp(2.75rem, 5.5vw, 4.75rem) clamp(1.5rem, 5vw, 4.5rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.about-split__inner {
+  max-width: 520px;
+}
+
+.about-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.about-feature-item__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--ax-radius-sm);
+  background: rgba(86, 219, 166, 0.14);
+  border: 1px solid rgba(86, 219, 166, 0.30);
+  color: var(--ax-mint-300);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+/* ---- Testimonials Carousel Wrapper ---- */
+.testimonial-carousel {
+  position: relative;
+}
+
+.testimonial-carousel__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+}
+
+.testimonial-carousel__arrow--prev { left: -21px; }
+.testimonial-carousel__arrow--next { right: -21px; }
+
+/* ---- Events Video Card ---- */
+.events-video-card {
+  position: relative;
+  border-radius: var(--ax-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--ax-shadow-md);
+  aspect-ratio: 16 / 11;
+  background: var(--ax-forest-900);
+}
+
+.events-video-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--ax-dur-slow) var(--ax-ease);
+}
+
+.events-video-card:hover img {
+  transform: scale(1.04);
+}
+
+.events-video-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(5, 31, 25, 0.12) 0%, rgba(5, 31, 25, 0.48) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---- Full-Bleed Campus Spirit Lawn Banner ---- */
+.spirit-banner {
+  position: relative;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--ax-white);
+  overflow: hidden;
+  isolation: isolate;
+  padding: clamp(3.5rem, 6vw, 5rem) 0;
+}
+
+.spirit-banner__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  z-index: -2;
+}
+
+.spirit-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--ax-overlay-lawn);
+  z-index: -1;
+}
+
+/* ---- Homepage Responsive Tweaks ---- */
+@media (max-width: 1199.98px) {
+  .discipline-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .hero-home__script {
+    right: 1rem;
+    bottom: 5rem;
+    max-width: 132px;
+    font-size: 1.45rem;
+  }
+  .path-banner__script {
+    top: 1rem;
+    right: 1rem;
+    font-size: 1.55rem;
+  }
+  .testimonial-carousel__arrow--prev { left: 8px; }
+  .testimonial-carousel__arrow--next { right: 8px; }
+}
+
+@media (max-width: 991.98px) {
+  .hero-home {
+    min-height: 460px;
+    padding-bottom: 4.5rem;
+  }
+  .hero-home__bg {
+    object-position: 78% 18%;
+  }
+  .hero-home__script,
+  .path-banner__script {
+    display: none;
+  }
+  .hands-on-media__badge {
+    left: 12px;
+    bottom: 12px;
+  }
+  .about-split {
+    grid-template-columns: 1fr;
+  }
+  .about-split__media {
+    min-height: 300px;
+  }
+  .path-banner__bg {
+    width: 100%;
+    opacity: 0.25;
+  }
+  .testimonial-carousel__arrow {
+    display: none;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .discipline-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hero-home::before {
+    background: linear-gradient(
+      180deg,
+      rgba(5, 31, 25, 0.86) 0%,
+      rgba(7, 43, 34, 0.78) 60%,
+      rgba(5, 31, 25, 0.90) 100%
+    );
+  }
+  .path-tabs-wrap {
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 479.98px) {
+  .discipline-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-live-pill {
+    font-size: 0.7rem;
+    padding: 0.35rem 0.72rem;
+  }
+}

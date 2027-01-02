@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antixor Academy — Premium Education &amp; Coaching</title>
+  <meta name="description" content="Antixor Academy offers world-class academic programmes, focused coaching classes, expert faculty, and modern campus facilities.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <script>try{if(localStorage.getItem("antixor_edu_v1_theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(_){}</script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Playfair+Display:ital,wght@0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 & Bootstrap Icons 1.11.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Design System & Homepage CSS -->
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body data-root="" data-page="home">
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+
+  <!-- Shared Single-Row Sticky Header -->
+  <header data-component="header"></header>
+
+  <main id="mainContent">
+    <!-- 1. HERO SECTION --> 
+    <section class="hero-home">
+      <img src="assets/img/hero-campus-student.jpg" alt="Smiling Antixor Academy student holding notebooks on campus" class="hero-home__bg">
+      <div class="container position-relative">
+        <div class="row">
+          <div class="col-lg-7 col-xl-6">
+            <div class="hero-live-pill">
+              <span class="hero-live-pill__dot" aria-hidden="true"></span>
+              <span>2026–27 Global Intake Open · Merit Scholarships up to 50%</span>
+            </div>
+            <span class="eyebrow eyebrow--inverse" id="homeHeroEyebrow">Learn · Grow · Build Your Future</span>
+            <h1 class="hero-home__title">
+              <span id="homeHeroTitlePrefix">Your Dream Education Starts</span>
+              <span class="text-accent-italic" id="homeHeroTitleHighlight">Here</span>
+            </h1>
+            <p class="hero-home__subtitle" id="homeHeroSubtitle">
+              Antixor Academy provides world-class education, structured coaching classes, modern learning environments, and a supportive community to help you achieve your goals.
+            </p>
+            <div class="d-flex flex-wrap align-items-center gap-3">
+              <a href="courses.html" class="btn-ax btn-mint btn-ax-lg">
+                <span>Explore Programs</span>
+                <i class="bi bi-arrow-right btn-arrow" aria-hidden="true"></i>
+              </a>
+              <button type="button" class="btn-ax btn-outline-frosted btn-ax-lg" id="homeWatchTourBtn">
+                <i class="bi bi-play-circle" aria-hidden="true"></i>
+                <span>Watch Campus Tour</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-home__script" id="homeHeroScript" aria-hidden="true">More Than Just Education</div>
+    </section>
+
+    <!-- 2. FLOATING KEY METRICS BAR -->
+    <div class="container">
+      <div class="metrics-bar metrics-bar--overlap">
+        <div class="row g-2">
+          <div class="col-6 col-lg-3 metric-col">
+            <div class="metric-item">
+              <div class="metric-item__icon"><i class="bi bi-bank" aria-hidden="true"></i></div>
+              <div>
+                <div class="metric-item__value">Top Ranked</div>
+                <div class="metric-item__label">Academy in the region</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3 metric-col">
+            <div class="metric-item">
+              <div class="metric-item__icon"><i class="bi bi-journal-check" aria-hidden="true"></i></div>
+              <div>
+                <div class="metric-item__value" data-count-to="50" data-count-suffix="+">50+</div>
+                <div class="metric-item__label">Academic Programs &amp; Courses</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3 metric-col">
+            <div class="metric-item">
+              <div class="metric-item__icon"><i class="bi bi-people" aria-hidden="true"></i></div>
+              <div>
+                <div class="metric-item__value" data-count-to="10000" data-count-suffix="+">10,000+</div>
+                <div class="metric-item__label">Active Students Worldwide</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3 metric-col">
+            <div class="metric-item">
+              <div class="metric-item__icon"><i class="bi bi-trophy" aria-hidden="true"></i></div>
+              <div>
+                <div class="metric-item__value" data-count-to="95" data-count-suffix="%">95%</div>
+                <div class="metric-item__label">Graduate &amp; Exam Success</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2B. GLOBAL RECOGNITION & ACCREDITATION MARQUEE -->
+    <div class="ax-trust-strip" aria-label="Academic recognitions and partner affiliations">
+      <div class="ax-marquee">
+        <div class="ax-marquee__track">
+          <span class="ax-trust-item"><i class="bi bi-patch-check-fill"></i>ISO 21001 Educational Quality</span>
+          <span class="ax-trust-item"><i class="bi bi-globe2"></i>Global STEM Innovation Alliance</span>
+          <span class="ax-trust-item"><i class="bi bi-award-fill"></i>Cambridge Assessment Partner</span>
+          <span class="ax-trust-item"><i class="bi bi-cpu-fill"></i>IEEE Campus Student Hub</span>
+          <span class="ax-trust-item"><i class="bi bi-mortarboard-fill"></i>Commonwealth Scholar Network</span>
+          <span class="ax-trust-item"><i class="bi bi-building-check"></i>AACSB Aligned Curriculum</span>
+        </div>
+        <div class="ax-marquee__track" aria-hidden="true">
+          <span class="ax-trust-item"><i class="bi bi-patch-check-fill"></i>ISO 21001 Educational Quality</span>
+          <span class="ax-trust-item"><i class="bi bi-globe2"></i>Global STEM Innovation Alliance</span>
+          <span class="ax-trust-item"><i class="bi bi-award-fill"></i>Cambridge Assessment Partner</span>
+          <span class="ax-trust-item"><i class="bi bi-cpu-fill"></i>IEEE Campus Student Hub</span>
+          <span class="ax-trust-item"><i class="bi bi-mortarboard-fill"></i>Commonwealth Scholar Network</span>
+          <span class="ax-trust-item"><i class="bi bi-building-check"></i>AACSB Aligned Curriculum</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. EXPLORE OUR ACADEMIC PROGRAMS + 5-COL DISCIPLINES -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5 mb-5">
+          <div class="col-lg-5 reveal-left">
+            <span class="eyebrow">Our Programs</span>
+            <h2 class="section-title">Explore Our Academic Programs</h2>
+            <p class="section-lead mb-4">
+              From technology to business, arts to sciences — find the structured academic or coaching pathway that matches your passion and builds your future.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="academic-programmes.html" class="btn-ax btn-emerald">
+                <span>View All Programs</span>
+                <i class="bi bi-arrow-right btn-arrow" aria-hidden="true"></i>
+              </a>
+              <a href="coaching-classes.html" class="btn-ax btn-outline-emerald">
+                <span>Coaching Classes</span>
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-7 reveal-right">
+            <div class="hands-on-media">
+              <div class="hands-on-media__frame">
+                <img src="assets/img/programs-hands-on.jpg" alt="Students collaborating on laptops in the Antixor library" loading="lazy">
+              </div>
+              <div class="floating-media-badge hands-on-media__badge">
+                <div class="floating-media-badge__icon"><i class="bi bi-laptop" aria-hidden="true"></i></div>
+                <div class="flex-grow-1">
+                  <strong class="d-block text-ink" style="font-size:0.88rem;">Hands-on Learning</strong>
+                  <small class="text-muted-ax">Real-World Skills</small>
+                </div>
+                <button type="button" class="play-circle play-circle--sm" id="homeHandsOnPlayBtn" aria-label="Preview hands-on learning">
+                  <i class="bi bi-play-fill" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5-Column Discipline Grid -->
+        <div class="discipline-grid" id="homeDisciplines"></div>
+      </div>
+    </section>
+
+    <!-- 4. DARK FOREST SPLIT BANNER ("Find the Right Path") -->
+    <section class="path-banner">
+      <img src="assets/img/banner-right-student.jpg" alt="Focused student studying on laptop inside sunlit glass atrium" class="path-banner__bg" loading="lazy">
+      <div class="container position-relative">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <span class="eyebrow eyebrow--inverse">Our Programs</span>
+            <h2 class="section-title section-title--inverse" id="homeBannerHeading">Find the Right Path for Your Future</h2>
+            <p class="section-lead section-lead--inverse mb-4" id="homeBannerBody">
+              Flexible learning options, expert coaching guidance, and industry-relevant curricula designed to help you thrive.
+            </p>
+            <a href="courses.html" class="btn-ax btn-mint">
+              <span>Browse All Programs</span>
+              <i class="bi bi-arrow-right btn-arrow" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <span class="path-banner__script" aria-hidden="true">Your Future<br>Our Priority</span>
+    </section>
+
+    <!-- 5. FILTERABLE 3x2 PROGRAMS GRID -->
+    <section class="section-pad-sm bg-surface-50">
+      <div class="container">
+        <div class="path-tabs-wrap mb-4">
+          <div class="filter-tabs" id="homeProgramTabs" role="tablist" aria-label="Filter programmes by level">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-category="All">All Programs</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="Undergraduate">Undergraduate</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="Postgraduate">Postgraduate</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="Diploma & Certificate">Diploma &amp; Certificate</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="Online Learning">Online Learning</button>
+          </div>
+        </div>
+
+        <div class="row g-4" id="homeProgramsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 6. 50/50 EDGE-TO-EDGE SPLIT ABOUT BAND -->
+    <section class="about-split">
+      <div class="about-split__media">
+        <img src="assets/img/campus-architecture.jpg" alt="Antixor Academy modern brick and glass campus courtyard" loading="lazy">
+      </div>
+      <div class="about-split__content">
+        <div class="about-split__inner reveal">
+          <span class="eyebrow eyebrow--inverse" id="homeAboutEyebrow">About Antixor Academy</span>
+          <h2 class="section-title section-title--inverse mb-3" id="homeAboutHeading">A Place to Learn, Grow and Belong</h2>
+          <p class="section-lead section-lead--inverse mb-4" id="homeAboutBody">
+            At Antixor Academy, we believe education is more than a degree — it is a journey of discovery, discipline, and purpose. Our diverse community, expert faculty, and modern facilities create the right environment for lasting success.
+          </p>
+          <div class="row g-3 mb-4 pb-1">
+            <div class="col-sm-4">
+              <div class="about-feature-item">
+                <span class="about-feature-item__icon"><i class="bi bi-building" aria-hidden="true"></i></span>
+                <span>Modern Campus &amp; Facilities</span>
+              </div>
+            </div>
+            <div class="col-sm-4">
+              <div class="about-feature-item">
+                <span class="about-feature-item__icon"><i class="bi bi-person-badge" aria-hidden="true"></i></span>
+                <span>Expert Faculty &amp; Mentors</span>
+              </div>
+            </div>
+            <div class="col-sm-4">
+              <div class="about-feature-item">
+                <span class="about-feature-item__icon"><i class="bi bi-globe2" aria-hidden="true"></i></span>
+                <span>Global Opportunities</span>
+              </div>
+            </div>
+          </div>
+          <a href="about.html" class="btn-ax btn-white-arrow">
+            <span>Learn More About Us</span>
+            <i class="bi bi-arrow-right btn-arrow" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. DARK IMPACT NUMBERS STRIP -->
+    <section class="impact-band">
+      <img src="assets/img/home-impact-bg.jpg" alt="" class="impact-band__bg" loading="lazy">
+      <div class="container position-relative">
+        <div class="text-center mb-4">
+          <h2 class="section-title section-title--inverse">Our Impact in Numbers</h2>
+          <p class="section-lead section-lead--inverse mx-auto">Years of academic excellence, focused coaching, and thousands of proud alumni.</p>
+        </div>
+        <div class="row g-3">
+          <div class="col-6 col-lg-3">
+            <div class="impact-stat">
+              <div class="impact-stat__icon"><i class="bi bi-shield-check" aria-hidden="true"></i></div>
+              <div class="impact-stat__value" data-count-to="10" data-count-suffix="+">10+</div>
+              <div class="impact-stat__label">Years of Excellence</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="impact-stat">
+              <div class="impact-stat__icon"><i class="bi bi-journal-bookmark" aria-hidden="true"></i></div>
+              <div class="impact-stat__value" data-count-to="50" data-count-suffix="+">50+</div>
+              <div class="impact-stat__label">Academic Programs</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="impact-stat">
+              <div class="impact-stat__icon"><i class="bi bi-people" aria-hidden="true"></i></div>
+              <div class="impact-stat__value" data-count-to="10000" data-count-suffix="+">10,000+</div>
+              <div class="impact-stat__label">Students Enrolled</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="impact-stat">
+              <div class="impact-stat__icon"><i class="bi bi-award" aria-hidden="true"></i></div>
+              <div class="impact-stat__value" data-count-to="95" data-count-suffix="%">95%</div>
+              <div class="impact-stat__label">Placement &amp; Success Rate</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7B. CORE PILLARS, EXPERT FACULTY & STUDENT SUCCESS STORIES -->
+    <section class="section-pad bg-surface-50 border-bottom border-ax">
+      <div class="container">
+        <div class="row g-3 mb-5">
+          <div class="col-md-4">
+            <div class="ax-panel p-3 h-100 d-flex align-items-start gap-3">
+              <div class="metric-item__icon"><i class="bi bi-patch-check" aria-hidden="true"></i></div>
+              <div>
+                <strong class="d-block text-ink mb-1">Quality Education</strong>
+                <small class="text-muted-ax">Structured curricula, hands-on labs, and industry-aligned assessments.</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="ax-panel p-3 h-100 d-flex align-items-start gap-3">
+              <div class="metric-item__icon"><i class="bi bi-person-check" aria-hidden="true"></i></div>
+              <div>
+                <strong class="d-block text-ink mb-1">Expert Guidance</strong>
+                <small class="text-muted-ax">Dedicated professors, doubt clinics, and personalized study roadmaps.</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="ax-panel p-3 h-100 d-flex align-items-start gap-3">
+              <div class="metric-item__icon"><i class="bi bi-trophy" aria-hidden="true"></i></div>
+              <div>
+                <strong class="d-block text-ink mb-1">Student Success</strong>
+                <small class="text-muted-ax">Proven exam ranks, fellowships, and 95% placement progression.</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-3 mb-4">
+          <div>
+            <span class="eyebrow">Mentors &amp; Outcomes</span>
+            <h2 class="section-title mb-1">Expert Faculty &amp; Success Stories</h2>
+            <p class="section-lead mb-0">Learn directly from seasoned educators who guide our top-ranking scholars and graduates.</p>
+          </div>
+          <div class="d-flex flex-wrap gap-3 flex-shrink-0">
+            <a href="faculty.html" class="link-arrow"><span>Meet Faculty</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <a href="achievements.html" class="link-arrow"><span>All Achievements</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="row g-4 mb-4" id="homeFacultyGrid"></div>
+        <div class="row g-3" id="homeSuccessRow"></div>
+      </div>
+    </section>
+
+    <!-- 8. TESTIMONIALS CAROUSEL -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-3 mb-4">
+          <div>
+            <span class="eyebrow">Best Student Reviews</span>
+            <h2 class="section-title mb-1">Real Stories. Lasting Impact.</h2>
+            <p class="section-lead mb-0">Hear directly from students, alumni, and parents about their journey at Antixor Academy.</p>
+          </div>
+          <a href="testimonials.html" class="link-arrow flex-shrink-0">
+            <span>View All Stories</span>
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="testimonial-carousel">
+          <button type="button" class="carousel-arrow testimonial-carousel__arrow testimonial-carousel__arrow--prev" id="homeTestPrev" aria-label="Previous testimonials">
+            <i class="bi bi-chevron-left" aria-hidden="true"></i>
+          </button>
+          <div class="row g-4" id="homeTestimonialsTrack"></div>
+          <button type="button" class="carousel-arrow testimonial-carousel__arrow testimonial-carousel__arrow--next" id="homeTestNext" aria-label="Next testimonials">
+            <i class="bi bi-chevron-right" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <div class="carousel-dots mt-4" id="homeTestimonialDots" role="tablist" aria-label="Testimonial slides"></div>
+      </div>
+    </section>
+
+    <!-- 9. LATEST NEWS & UPDATES -->
+    <section class="section-pad bg-surface-50 border-top border-bottom border-ax">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-3 mb-4">
+          <div>
+            <span class="eyebrow">Latest News</span>
+            <h2 class="section-title mb-1">News &amp; Updates</h2>
+            <p class="section-lead mb-0">Stay informed with the latest announcements, achievements, and learning resources.</p>
+          </div>
+          <a href="blog.html" class="link-arrow flex-shrink-0">
+            <span>View All News</span>
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="row g-4" id="homeNewsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 10. UPCOMING EVENTS SPLIT SECTION -->
+    <section class="section-pad bg-surface-100">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-6 reveal-left">
+            <div class="d-flex flex-wrap align-items-end justify-content-between gap-2 mb-3">
+              <div>
+                <span class="eyebrow">Upcoming Events</span>
+                <h2 class="section-title mb-1">Don't Miss Out</h2>
+              </div>
+              <a href="events.html" class="link-arrow">
+                <span>View All Events</span>
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+            <p class="section-lead mb-4">Join our career fairs, workshops, mock exam bootcamps, and campus community gatherings.</p>
+            <div class="d-grid gap-3" id="homeEventsList"></div>
+          </div>
+
+          <div class="col-lg-6 reveal-right">
+            <div class="events-video-card">
+              <img src="assets/img/event-seminar.jpg" alt="Students participating in an interactive Antixor Academy workshop" loading="lazy">
+              <div class="events-video-card__overlay">
+                <button type="button" class="play-circle play-pulse" id="homeEventsPlayBtn" aria-label="Watch events highlight reel">
+                  <i class="bi bi-play-fill" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. CAMPUS SPIRIT LAWN BANNER -->
+    <section class="spirit-banner">
+      <img src="assets/img/campus-lawn.jpg" alt="Students studying together on the Antixor Academy campus lawn" class="spirit-banner__bg" loading="lazy">
+      <div class="container position-relative">
+        <h2 class="section-title section-title--inverse mb-2" id="homeSpiritHeading" style="font-size:clamp(1.9rem,3.6vw,2.75rem);">Explore. Learn. Achieve.</h2>
+        <p class="section-lead section-lead--inverse mx-auto mb-4" id="homeSpiritSubtitle">Join a vibrant learning community that believes in your potential.</p>
+        <a href="admissions.html" class="btn-ax btn-mint btn-ax-lg">
+          <span>Apply for Admission</span>
+          <i class="bi bi-arrow-right btn-arrow" aria-hidden="true"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- 12. PRE-FOOTER CTA BANNER (Shared Component) -->
+    <section data-component="cta-banner" data-bg="assets/img/cta-banner-bg.jpg"></section>
+  </main>
+
+  <!-- Shared Deep-Forest Footer -->
+  <footer data-component="footer"></footer>
+
+  <!-- Bootstrap 5 JS & Core Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>
